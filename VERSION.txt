@@ -1,0 +1,3 @@
+﻿Smart Vocabulary - v1.0
+Version: 1.0.0+1
+Build Date: 2026-06-01

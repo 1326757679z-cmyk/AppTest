@@ -1,0 +1,32 @@
+Smart Vocabulary - v1.0 Quick Start
+===================================
+
+Quick Installation
+==================
+
+1. Copy smart_vocabulary_v1.0.apk to your phone
+2. Tap to install
+3. Allow unknown sources if needed
+4. Start learning!
+
+Features
+========
+- Multiple word banks (CET4/CET6/Gaokao/IELTS/Kaoyan)
+- 3-stage learning (Recognition -> Memory -> Spelling)
+- Auto TTS pronunciation
+- Learning progress resume
+- Mastered words collection
+- Daily learning plan
+- Dark/Light themes
+
+Tips
+====
+- Start with Recognition stage
+- Tap speaker for pronunciation
+- Complete all 3 stages
+- Words auto-add to mastered list
+
+Happy Learning!
+
+Version: 1.0.0+1
+Date: 2026-06-01
